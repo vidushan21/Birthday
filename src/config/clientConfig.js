@@ -25,10 +25,10 @@ export const config = {
   // ── 📷 POLAROID GALLERY ────────────────────────────────
   // Set to null for placeholder, or use image path/URL
   photos: [
-    new URL("../assets/photos/2024_10_08_17_33_IMG_2909.jpg", import.meta.url).href,
+    new URL("../assets/photos/2024_10_08_17_33_IMG_2909.JPG", import.meta.url).href,
     new URL("../assets/photos/WhatsApp Image 2026-06-26 at 23.19.06.jpeg", import.meta.url).href,
-    new URL("../assets/photos/2024_09_08_11_42_IMG_3463.jpg", import.meta.url).href,
-    new URL("../assets/photos/2024_10_10_14_28_IMG_3037.jpg", import.meta.url).href,
+    new URL("../assets/photos/2024_09_08_11_42_IMG_3463.JPG", import.meta.url).href,
+    new URL("../assets/photos/2024_10_10_14_28_IMG_3037.JPG", import.meta.url).href,
   ],
   photoCaptions: [
     "Our first day 🌸",
@@ -51,49 +51,49 @@ export const config = {
     emoji: "🌹",
     title: "The day it all began",
     description: "The moment I first saw you, I knew my world would never be the same again.",
-    image: new URL("../assets/photos/2024_10_08_16_28_IMG_2784.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_10_08_16_28_IMG_2784.JPG", import.meta.url).href,
   },
   {
     emoji: "✈️",
     title: "Our first adventure together",
     description: "Side by side, discovering the world — every road is beautiful when you are with me.",
-    image: new URL("../assets/photos/2024_09_08_11_42_IMG_3463.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_09_08_11_42_IMG_3463.JPG", import.meta.url).href,
   },
   {
     emoji: "💕",
     title: "The moment I fell for you",
     description: "It was quiet and ordinary — and then I looked at you and everything changed forever.",
-    image: new URL("../assets/photos/2024_10_08_17_33_IMG_2909.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_10_08_17_33_IMG_2909.JPG", import.meta.url).href,
   },
   {
     emoji: "👀",
     title: "Through my eyes",
     description: "This is how I see you — always. Radiant, effortless, and completely breathtaking.",
-    image: new URL("../assets/photos/2024_10_23_16_12_IMG_3354.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_10_23_16_12_IMG_3354.JPG", import.meta.url).href,
   },
   {
     emoji: "🫦",
     title: "Closer than words",
     description: "In that one moment, no words were needed. Just us, and everything we didn't have to say.",
-    image: new URL("../assets/photos/2024_10_11_13_46_IMG_3092.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_10_11_13_46_IMG_3092.JPG", import.meta.url).href,
   },
   {
     emoji: "🎂",
     title: "Your special day",
     description: "Today the world celebrates the most beautiful soul I have ever known. Happy Birthday, my love.",
-    image: new URL("../assets/photos/2024_10_25_10_58_IMG_3476.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_10_25_10_58_IMG_3476.JPG", import.meta.url).href,
   },
   {
     emoji: "😊",
     title: "That smile of yours",
     description: "The smile that makes everything right. I would do anything to see it every single day.",
-    image: new URL("../assets/photos/2024_10_29_17_36_IMG_3674.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_10_29_17_36_IMG_3674.JPG", import.meta.url).href,
   },
   {
     emoji: "🤝",
     title: "Hand in hand",
     description: "Wherever life takes us — I will always reach for your hand. Always.",
-    image: new URL("../assets/photos/2024_10_10_14_28_IMG_3037.jpg", import.meta.url).href,
+    image: new URL("../assets/photos/2024_10_10_14_28_IMG_3037.JPG", import.meta.url).href,
   },
   {
     emoji: "✨",
